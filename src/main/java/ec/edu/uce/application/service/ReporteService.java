@@ -42,7 +42,7 @@ public class ReporteService {
     }
 
     public List<Reporte> buscarTodos(){
-        return (List) this.reporteRepositoryImpl.findAll();
+        return this.reporteRepositoryImpl.findAll().list();
     }
 
 }
