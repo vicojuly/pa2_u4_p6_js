@@ -38,8 +38,8 @@ public class LibroService {
         this.libroRepositoryImpl.delete(libro);
     }
 
-    public List<Reporte> buscarTodos(){
-        return (List) this.libroRepositoryImpl.findAll();
+    public List<Libro> buscarTodos(){
+        return this.libroRepositoryImpl.findAll().list();
     }
 
     public Libro buscarPorId(Integer id){
